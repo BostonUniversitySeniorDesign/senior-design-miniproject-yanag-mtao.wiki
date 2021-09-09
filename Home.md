@@ -14,11 +14,11 @@ Welcome to the senior-design-miniproject wiki!
       * And Expo, since that seems to make it easier
 
 
-Tentative Database Structure:
+# Tentative Database Structure:
 
-User: user id, gmail (?)
-Recipe: owner id (User), [{food id, # servings}]
-Food: food id, name, barcode number (?), serving size, calories per serving
+* User: user id, gmail (?)
+* Recipe: owner id (User), [{food id, # servings}]
+* Food: food id, name, barcode number (?), serving size, calories per serving
  
 
 
