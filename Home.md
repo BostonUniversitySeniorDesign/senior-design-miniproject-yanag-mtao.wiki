@@ -10,7 +10,7 @@ Welcome to the senior-design-miniproject wiki!
 
 * Frontend/Mobile Application - Yana is in charge of this part
   * What cross platform mobile framework? Flutter or React Native?
-    * React Native, since Yana has some experience with ReactJS before (but not React Native)
+    * React Native, since Yana has some experience with ReactJS before (but not React Native or mobile dev in general)
       * And Expo, since that seems to make it easier
 
 
